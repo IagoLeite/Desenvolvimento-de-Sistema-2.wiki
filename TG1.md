@@ -1,3 +1,8 @@
+Matheus Vaghetti Gomes - 32333749
+Iago Leite Chain Intacli -32339331
+Nicolai Jeroshenko Ziminiani - 32320159
+Mariana Marcos - 32366280
+
 Cenário de Negócio / Concepção:
 
 1. Problema ou Oportunidade Percebida:
