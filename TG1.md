@@ -72,3 +72,7 @@ O entregador retira o pedido do restaurante e inicia a entrega.
 O entregador atualiza o status de entrega no sistema, informando quando está próximo ao endereço de entrega.
 O cliente recebe a entrega e confirma a recepção dos itens.
 O cliente tem a opção de avaliar a entrega e o restaurante, proporcionando feedback para futuras melhorias.
+
+4. Diagrama de Caso de Uso UML:
+
+![Diagrama](https://github.com/IagoLeite/Desenvolvimento-de-Sistema-2/assets/142848767/81c9b81f-57b3-4202-8e13-e863b712f4a2)
