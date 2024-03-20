@@ -61,24 +61,43 @@ Administrador do Sistema:
 2.
 Cliente		
 -Cliente escolhe o que deseja consumir e escolhe pelo app
--Após o pagamento ser aprovado o cliente poderá rastrear seu pedido 
+
+-Após o pagamento ser aprovado o cliente poderá rastrear seu pedido
+ 
 -Após o pedido chegar o cliente poderá avaliar o pedido de 0 a 5 estrelas
+
 -O cliente poderá personalizar seu perfil da forma como preferir
+
 Restaurante:
+
 -Após a confirmação do pagamento o restaurante poderá confirmar o pedido
+
 -Após a conclusão do pedido o restaurante poderá atualizar o status do pedido para pronto
+
  -O restaurante poderá disponibilizar seu cardápio para os usuários do app 
+
 -O restaurante poderá analisar o histórico de pedidos
+
 Entregador:
+
 -O entregador mais próximo do cliente poderá aceitar o pedido ou recusá-lo 
+
 -Ao chegar no destino o entregador entrega o pedido ao cliente 
+
 -Após a conclusão da entrega o entregador pode alterar o status do pedido para entregue
+
 -Ao retirar o pedido  do restaurante o entregador poderá visualizar a rota para chegar ao destino
+
 Administrador do Sistema:
+
 -O administrador do sistema poderá Gerenciar Restaurantes que estão dentro do app 
+
 -O administrador do sistema poderá Gerenciar os Entregadores que querem se juntar ao app e os que já fazem parte.
+
 -O administrador irá Monitorar o Sistema para evitar falhas e corrigir erros 
+
 -O administrador poderá Visualizar Relatórios de Desempenho dos restaurantes, clientes e entregadores
+
 
 3.
 O cliente realiza o pedido pelo aplicativo de acordo com suas preferências e após a confirmação do pagamento é  iniciado o sistema de entrega, do restaurante até o entregador e do entregador ao cliente.
